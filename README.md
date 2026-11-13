@@ -16,7 +16,7 @@
 </p>
 
 <h3 align="center">
-  🕸️ Full Stack Developer from Nepal 🇳🇵 &nbsp; | &nbsp; Your Friendly Neighborhood Coder
+  🕸️ Full Stack Developer from Nepal 🇳🇵 &nbsp;
 </h3>
 
 <p align="center">
@@ -101,7 +101,7 @@
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Spider-Man Divider"/>
 </p>
 
-# 📊 Web-Shooter Analytics (Dark-Mode Optimized)
+# Analytics (Dark-Mode Optimized)
 
 <p align="center">
   <!-- General Stats Card -->
@@ -139,7 +139,7 @@
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Spider-Man Divider"/>
 </p>
 
-# ⚡ Spider-Sense Priorities
+# ⚡
 
 ```text
 🕸️ Full Stack Web Architecture
