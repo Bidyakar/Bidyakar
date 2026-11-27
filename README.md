@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0D1117,50:1F6FEB,100:0D1117&text=Bidyakar%20Bhatta&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Web%20Developer%20%7C%20React%20%7C%20Next.js&descAlignY=58&descSize=18" alt="Bidyakar Bhatta Banner"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:0D1117,50:1F6FEB,100:0D1117&text=Bidyakar%20Bhatta&fontSize=50&fontColor=FFFFFF&fontAlignY=35&desc=Full%20Stack%20Web%20Developer%20%7C%20React%20%7C%20Next.js&descAlignY=56&descSize=18&animation=fadeIn" alt="Bidyakar Bhatta Banner"/>
 </p>
 
 <p align="center">
@@ -71,12 +71,4 @@ Full Stack Web Developer from Nepal focused on building modern, scalable, and ac
 
 <p align="center">
   <img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=Bidyakar&theme=github-dark-blue&hide_border=true" alt="GitHub Streak Stats"/>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bidyakar/Bidyakar/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Bidyakar/Bidyakar/output/github-contribution-grid-snake.svg">
-    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/Bidyakar/Bidyakar/output/github-contribution-grid-snake.svg">
-  </picture>
 </p>
